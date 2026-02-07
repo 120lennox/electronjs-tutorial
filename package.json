@@ -1,0 +1,19 @@
+{
+  "name": "my-electron-app",
+  "version": "1.0.0",
+  "description": "hello world",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \\\"Error: no test specified\\\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/120lennox/electronjs-tutorial.git"
+  },
+  "author": "lennox",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/120lennox/electronjs-tutorial/issues"
+  },
+  "homepage": "https://github.com/120lennox/electronjs-tutorial#readme"
+}
