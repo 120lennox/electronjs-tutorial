@@ -4,6 +4,7 @@
   "description": "hello world",
   "main": "main.js",
   "scripts": {
+    "start": "electron .",
     "test": "echo \\\"Error: no test specified\\\" && exit 1"
   },
   "repository": {
@@ -15,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/120lennox/electronjs-tutorial/issues"
   },
-  "homepage": "https://github.com/120lennox/electronjs-tutorial#readme"
+  "homepage": "https://github.com/120lennox/electronjs-tutorial#readme",
+  "devDependencies": {
+    "electron": "^40.2.1"
+  }
 }
